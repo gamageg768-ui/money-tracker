@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(\"d:/under developing/money-tracker/src/components/Layout/TopBar.tsx\":*)"
-    ]
-  }
-}
